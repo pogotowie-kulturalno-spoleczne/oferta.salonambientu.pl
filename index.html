@@ -209,7 +209,7 @@
   .sa-formy { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 32px; margin-top: 40px; max-width: 900px; }
   .sa-formy div { border-top: 1px solid var(--ink); padding-top: 14px; }
   .sa-formy b { font-family: var(--head); font-weight: 700; text-transform: uppercase; font-size: 14px; display: block; margin-bottom: 4px; }
-  .sa-cena { margin-top: 24px; font-family: var(--head); font-weight: 700; text-transform: uppercase; font-size: 15px; line-height: 1.35; }
+  .sa-cena { margin-top: 28px; font-family: var(--font); font-weight: 500; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.25; }
 
   /* ---------- liczby ---------- */
   .sa-liczby { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 24px; margin: 40px 0 96px; }
@@ -270,6 +270,19 @@
   </div>
 </section>
 
+<!-- ============ LICZBY ============ -->
+<section class="sa-sec" aria-label="Salony w liczbach" style="padding-top:0">
+  <div class="sa-wrap">
+    <p class="sa-big sa-narrow" style="margin-bottom:0">Paradoks Salonów Ambientu polega na tym, że dają ludziom wyciszenie, ale o&nbsp;wydarzeniu jest naprawdę głośno.</p>
+    <div class="sa-liczby" style="margin-bottom:0">
+      <div class="sa-liczba"><b>100</b>Salonów i&nbsp;Ambient Parków od 2010 roku</div>
+      <div class="sa-liczba"><b>130+</b>artystów i&nbsp;artystek z&nbsp;Polski i&nbsp;ze świata</div>
+      <div class="sa-liczba"><b>17</b>sezonów z&nbsp;ambientem, od pierwszego Ambient Parku do dziś</div>
+      <div class="sa-liczba"><b>15</b>różnych serii, od pałacu po balon</div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ FILMY ============ -->
 <section class="sa-film" aria-labelledby="sa-filmy">
   <div class="sa-wrap">
@@ -287,7 +300,7 @@
 <!-- ============ ROK 2026 ============ -->
 <section aria-labelledby="sa-rok">
   <div class="sa-wrap sa-rok__head" style="padding-block:120px 72px">
-    <h2 id="sa-rok" style="font-size:clamp(34px,5.6vw,80px);margin:0">2026: pięć Salonów o&nbsp;ważnej tematyce</h2>
+    <h2 id="sa-rok" style="font-size:clamp(32px,3.8vw,56px);margin:0">2026: pięć Salonów o&nbsp;ważnej tematyce</h2>
     <div>
       <p>W&nbsp;tym roku pierwszy raz zrobiliśmy cały cykl wokół jednego tematu: dobrostanu. Każdy Salon brał na warsztat inną jego stronę, od odpoczynku w&nbsp;naturze po zdrowie psychiczne. To sprawy, o&nbsp;których mówi się za mało, a&nbsp;które dotyczą każdego z&nbsp;nas. Cykl dofinansował Minister Kultury i&nbsp;Dziedzictwa Narodowego w&nbsp;ramach programu „Muzyka”.</p>
       <p style="margin:0">Doszły też dwie nowe rzeczy. Wieczory prowadzili młodzi aktorzy i&nbsp;aktorki, a&nbsp;w każdym miejscu stawała instalacja świetlna Aliaksandra Pravalinskiego.</p>
@@ -367,7 +380,7 @@
     </div>
   </article>
 
-  <div class="sa-wrap sa-poza"><p class="sa-narrow sa-big">Do tego Poznański Salon w&nbsp;Pawilonie, Syberyjski Salon w&nbsp;Muzeum Pamięci Sybiru, Centralne Salony podczas Up To Date Festival i&nbsp;jeszcze kilka innych. Jesteśmy gotowi na więcej!</p></div>
+  <div class="sa-wrap sa-poza"><p class="sa-narrow sa-big">Do tego Poznański Salon w&nbsp;Pawilonie, Syberyjski Salon w&nbsp;Muzeum Pamięci Sybiru, Centralny Salon podczas Up To Date Festival i&nbsp;jeszcze kilka innych. Jesteśmy gotowi na więcej!</p><p style="margin-top:24px"><a class="sa-cta" href="#razem">Zobacz, co możemy zrobić razem <span aria-hidden="true">→</span></a></p></div>
 </section>
 
 <!-- ============ ŚWIATŁO ============ -->
@@ -475,7 +488,7 @@
 </section>
 
 <!-- ============ WSPÓŁPRACA ============ -->
-<section class="sa-sec" aria-labelledby="sa-razem" style="padding-top:0">
+<section class="sa-sec" id="razem" aria-labelledby="sa-razem" style="padding-top:0">
   <div class="sa-wrap">
     <div class="sa-narrow">
       <h2 id="sa-razem">Co możemy zrobić razem?</h2>
@@ -523,13 +536,6 @@
 <section class="sa-sec sa-kontakt" id="kontakt" aria-labelledby="sa-kontakt">
   <div class="sa-kv" aria-hidden="true"><i class="sa-kv__glow"></i><i class="sa-kv__frame"></i><i class="sa-kv__pillglow"></i><i class="sa-kv__pill"></i></div>
   <div class="sa-wrap">
-    <p class="sa-big sa-narrow" style="margin-bottom:0">Paradoks Salonów Ambientu polega na tym, że dają ludziom wyciszenie, ale o&nbsp;wydarzeniu jest naprawdę głośno.</p>
-    <div class="sa-liczby">
-      <div class="sa-liczba"><b>100</b>Salonów i&nbsp;Ambient Parków od 2010 roku</div>
-      <div class="sa-liczba"><b>130+</b>artystów i&nbsp;artystek z&nbsp;Polski i&nbsp;ze świata</div>
-      <div class="sa-liczba"><b>17</b>sezonów z&nbsp;ambientem, od pierwszego Ambient Parku do dziś</div>
-      <div class="sa-liczba"><b>15</b>różnych serii, od pałacu po balon</div>
-    </div>
     <h2 id="sa-kontakt">Wchodzisz?</h2>
     <p class="sa-narrow">Napisz albo zadzwoń. Opowiemy, jak to wygląda od kuchni, i&nbsp;razem wymyślimy Salon dla Ciebie.</p>
     <div class="sa-osoby">
