@@ -160,6 +160,9 @@
   .sa-stopka__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
   .sa-loga { display: flex; gap: 20px; flex-wrap: wrap; margin-top: 20px; }
   .sa-logo { width: 120px; height: 52px; border: 1px dashed #b9aabb; display: flex; align-items: center; justify-content: center; font-size: 12px; color: var(--szary); }
+  img.sa-logo { width: auto; border: 0; display: block; }
+  .sa-stopka .sa-loga { align-items: center; gap: 32px; }
+  @media (max-width: 900px) { .sa-stopka .sa-loga { justify-content: flex-start !important; gap: 20px 24px; } .sa-stopka img.sa-logo { height: 24px !important; } }
 
 
   /* ---------- filmy ---------- */
@@ -542,7 +545,7 @@
 <footer class="sa-stopka">
   <div class="sa-wrap sa-stopka__grid">
     <p>Organizator: Stowarzyszenie Pogotowie Kulturalno-Społeczne, ul. Słonimska 24/46, Białystok. <a href="https://uptodate.pl">uptodate.pl</a>, <a href="https://salonambientu.pl">salonambientu.pl</a></p>
-    <div class="sa-loga" style="margin-top:0;justify-content:flex-end"><div class="sa-logo">logo UTDF</div><div class="sa-logo">logo Agnella</div></div>
+    <div class="sa-loga" style="margin-top:0;justify-content:flex-end"><img class="sa-logo" src="images/logos/utdf.svg" alt="Up To Date Festival" style="height:36px"><img class="sa-logo" src="images/logos/agnella.svg" alt="Agnella" style="height:28px"><img class="sa-logo" src="images/logos/harmony-oils.svg" alt="Harmony Oils" style="height:32px"></div>
   </div>
 </footer>
 
