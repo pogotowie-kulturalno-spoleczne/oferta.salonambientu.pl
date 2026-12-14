@@ -115,7 +115,8 @@
   .sa-swiatlo__vis { position: relative; aspect-ratio: 4 / 5; }
   .sa-swiatlo__vis .sa-kv { inset: 6% 10%; aspect-ratio: auto; --canvas: #000; }
   .sa-swiatlo__vis .sa-foto { position: absolute; inset: 0; background: transparent; color: #cbb; outline-color: rgba(255,255,255,.3); }
-  .sa-swiatlo__vis img.sa-foto { height: 100%; aspect-ratio: auto; }
+  .sa-swiatlo__vis img.sa-foto { height: 100%; aspect-ratio: auto; box-shadow: 0 0 24px 4px rgba(248,207,210,.3), 0 0 80px 20px rgba(248,207,210,.22); }
+  .sa-swiatlo__vis:has(img.sa-foto) .sa-kv { display: none; }
 
   /* ---------- gdzie byliśmy ---------- */
   .sa-miejsca { columns: 2; column-gap: 64px; list-style: none; padding: 0; margin: 40px 0 0; }
