@@ -78,6 +78,7 @@
 
   /* miejsce na zdjęcie: podmień <div class="sa-foto"> na <img class="sa-foto" src="..." alt="..."> */
   .sa-foto { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; background: rgba(21,0,21,.08); outline: 1px dashed rgba(21,0,21,.35); outline-offset: -1px; display: flex; align-items: center; justify-content: center; color: var(--szary); font-size: 14px; text-align: center; padding: 16px; }
+  img.sa-foto { display: block; padding: 0; outline: none; background: none; }
   .sa-foto--szeroka { aspect-ratio: 21 / 9; }
 
   /* ---------- film ---------- */
@@ -113,6 +114,7 @@
   .sa-swiatlo__vis { position: relative; aspect-ratio: 4 / 5; }
   .sa-swiatlo__vis .sa-kv { inset: 6% 10%; aspect-ratio: auto; --canvas: #000; }
   .sa-swiatlo__vis .sa-foto { position: absolute; inset: 0; background: transparent; color: #cbb; outline-color: rgba(255,255,255,.3); }
+  .sa-swiatlo__vis img.sa-foto { height: 100%; aspect-ratio: auto; }
 
   /* ---------- gdzie byliśmy ---------- */
   .sa-miejsca { columns: 2; column-gap: 64px; list-style: none; padding: 0; margin: 40px 0 0; }
@@ -229,7 +231,7 @@
       <h2 id="sa-czym">Najważniejszy jest relaks!</h2>
       <p class="sa-big">Świat pędzi, a&nbsp;my od ponad dziesięciu lat zapraszamy ludzi do zatrzymania się. Wchodzisz do Strefy Ciszy, kładziesz się na dywanie, zamykasz oczy i&nbsp;słuchasz ambientu. Grało u&nbsp;nas ponad 1000 artystów i&nbsp;artystek z&nbsp;całego świata.</p>
       <p>Bilety znikają szybko, a&nbsp;sale wypełniają się po brzegi. Przychodzą do nas wierni fani ambientu i&nbsp;ludzie, którzy trafili na Salon pierwszy raz, bo ktoś ich namówił.</p>
-      <div class="sa-foto" style="margin-top:32px">Zdjęcie: publiczność leżąca na dywanach podczas Salonu</div>
+      <img class="sa-foto" src="images/publicznosc-na-dywanach.jpg" alt="publiczność leżąca na dywanach podczas Salonu" loading="lazy" style="margin-top:32px">
     </div>
     <ul class="sa-zasady">
       <li><strong>Koncerty i&nbsp;DJ sety</strong>Grają u&nbsp;nas czołowe postacie ambientu, neoklasyki i&nbsp;eksperymentalnej elektroniki, na żywo i&nbsp;za konsoletą.</li>
@@ -242,18 +244,15 @@
 </section>
 
 <!-- ============ FILMY ============ -->
-<!-- W GetResponse podmień każdy div sa-film__box na iframe, np.:
-<iframe src="https://www.youtube-nocookie.com/embed/ID_FILMU" title="TYTUŁ" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-ID filmów: BB8wbwyts4o (Dtekk), beYb4OWycj4 (Olga Markowska), nA7_nOrPWsI (Botanica), KaSdbG-m7BQ (Dtekk o&nbsp;muzyce ambient) -->
 <section class="sa-film" aria-labelledby="sa-filmy">
   <div class="sa-wrap">
     <h2 id="sa-filmy">The Art of Ambient</h2>
     <p class="sa-film__opis">Artyści, którzy grają na Salonach, opowiadają o&nbsp;ambiencie po swojemu.</p>
-    <div class="sa-film__box"><b>The Art of Ambient: Dtekk</b><span>Film z&nbsp;YouTube: BB8wbwyts4o</span></div>
+    <iframe src="https://www.youtube-nocookie.com/embed/BB8wbwyts4o" title="The Art of Ambient: Dtekk" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
     <div class="sa-filmy">
-      <div class="sa-film__box"><b>The Art of Ambient: Olga Markowska</b><span>Film z&nbsp;YouTube: beYb4OWycj4</span></div>
-      <div class="sa-film__box"><b>The Art of Ambient: Botanica</b><span>Film z&nbsp;YouTube: nA7_nOrPWsI</span></div>
-      <div class="sa-film__box"><b>Dtekk o&nbsp;muzyce ambient</b><span>Film z&nbsp;YouTube: KaSdbG-m7BQ</span></div>
+      <iframe src="https://www.youtube-nocookie.com/embed/beYb4OWycj4" title="The Art of Ambient: Olga Markowska" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      <iframe src="https://www.youtube-nocookie.com/embed/nA7_nOrPWsI" title="The Art of Ambient: Botanica" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      <iframe src="https://www.youtube-nocookie.com/embed/KaSdbG-m7BQ" title="Dtekk o muzyce ambient" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
     </div>
   </div>
 </section>
@@ -276,7 +275,7 @@ ID filmów: BB8wbwyts4o (Dtekk), beYb4OWycj4 (Olga Markowska), nA7_nOrPWsI (Bota
         <ul class="sa-sklad"><li>Tomasz Mreńca <small>live</small></li><li>Botanica</li><li>Dtekk</li></ul>
       </div>
       <div>
-        <div class="sa-foto">Zdjęcie: Wasilków, Cypel</div>
+        <img class="sa-foto" src="images/wasilkow-cypel.jpg" alt="Wasilków, Cypel" loading="lazy">
         <p>Siódmy raz nad rzeką Supraślą. Koce na trawie, wstęp wolny, mnóstwo rodzin z&nbsp;dziećmi i&nbsp;zajęcia dla najmłodszych. Salonem zamknęliśmy Dni Wasilkowa.</p>
       </div>
     </div>
@@ -305,7 +304,7 @@ ID filmów: BB8wbwyts4o (Dtekk), beYb4OWycj4 (Olga Markowska), nA7_nOrPWsI (Bota
         <p class="sa-cytat-jd" style="margin-top:40px">„Jest to miejsce z&nbsp;wielu względów symboliczne i&nbsp;bardzo ważne na mapie naszego regionu”<br><span class="sa-meta">Jędrzej Dondziło, pomysłodawca Salonów, przed wydarzeniem</span></p>
       </div>
       <div>
-        <div class="sa-foto">Zdjęcie: Salon na terenie szpitala w&nbsp;Choroszczy</div>
+        <img class="sa-foto" src="images/choroszcz.jpg" alt="Salon na terenie szpitala w&nbsp;Choroszczy" loading="lazy">
         <p>Słowo „Choroszcz” od dekad funkcjonuje jako żart i&nbsp;synonim obłędu. A&nbsp;za tym memem stoi jedna z&nbsp;najważniejszych placówek psychiatrycznych w&nbsp;Polsce. Postanowiliśmy pokazać ją od nowa: z&nbsp;muzyką, ludźmi i&nbsp;konkretną wiedzą.</p>
         <p>Na jedno popołudnie teren szpitala im. dr. Stanisława Deresza zamienił się w&nbsp;miejsce koncertów i&nbsp;rozmów. Rzecznik szpitala oprowadzał gości po terenie, a&nbsp;między występami psycholożka i&nbsp;psychoterapeutka Karolina Truś mówiła o&nbsp;emocjach, kryzysach i&nbsp;o tym, gdzie szukać pomocy. Cezaria zagrała razem z&nbsp;etiudą Marcina Tomkiela, scenicznym performance o&nbsp;wadze chorób psychicznych. Błażej Malinowski zaprezentował premierowo album, który powstał w&nbsp;czasie jego kryzysu psychicznego.</p>
         <p>Przyszli mieszkańcy, goście z&nbsp;całej Polski i&nbsp;pacjenci szpitala. Pierwsze 300 osób dostało pakiety z&nbsp;numerami telefonów zaufania, a&nbsp;wszyscy mogli zjeść darmową grochówkę z&nbsp;Baru u&nbsp;Deresza.</p>
@@ -321,7 +320,7 @@ ID filmów: BB8wbwyts4o (Dtekk), beYb4OWycj4 (Olga Markowska), nA7_nOrPWsI (Bota
         <ul class="sa-sklad"><li>Yoichi Kamimura</li><li>Uszko</li><li>Dtekk</li><li>Julian Świeżewski <small>narrator</small></li></ul>
       </div>
       <div>
-        <div class="sa-foto">Zdjęcie: Teatr Komuna Warszawa</div>
+        <img class="sa-foto" src="images/komuna-warszawa.jpg" alt="Teatr Komuna Warszawa" loading="lazy">
         <p>W&nbsp;Warszawie Salon odbył się już po raz 21. Ponownie w&nbsp;kultowym miejscu, Teatrze Komuna, z&nbsp;wybitnymi muzykami i&nbsp;docenianym aktorem Julianem Świeżewskim.</p>
       </div>
     </div>
@@ -335,7 +334,7 @@ ID filmów: BB8wbwyts4o (Dtekk), beYb4OWycj4 (Olga Markowska), nA7_nOrPWsI (Bota
         <ul class="sa-sklad"><li>Perila <small>live</small></li><li>Ulla <small>live</small></li><li>Dtekk</li><li>Filip Zaręba <small>narrator</small></li></ul>
       </div>
       <div>
-        <div class="sa-foto">Zdjęcie: Gdańsk, Targ Rakowy</div>
+        <img class="sa-foto" src="images/gdansk-targ-rakowy.jpg" alt="Gdańsk, Targ Rakowy" loading="lazy">
         <p>Finał cyklu, jak zwykle razem z&nbsp;Instytutem Kultury Miejskiej. Na zamknięcie przyjechały do nas Perila i&nbsp;Ulla, a&nbsp;instalacja świetlna jeszcze nigdy nie wyglądała tak imponująco.</p>
       </div>
     </div>
@@ -349,7 +348,7 @@ ID filmów: BB8wbwyts4o (Dtekk), beYb4OWycj4 (Olga Markowska), nA7_nOrPWsI (Bota
   <div class="sa-wrap sa-swiatlo__grid">
     <div class="sa-swiatlo__vis">
       <div class="sa-kv" aria-hidden="true"><i class="sa-kv__glow" style="opacity:.35"></i><i class="sa-kv__frame"></i><i class="sa-kv__pillglow"></i><i class="sa-kv__pill"></i></div>
-      <div class="sa-foto">Zdjęcie: instalacja świetlna Aliaksandra Pravalinskiego</div>
+      <img class="sa-foto" src="images/instalacja-pravalinski.jpg" alt="instalacja świetlna Aliaksandra Pravalinskiego" loading="lazy">
     </div>
     <div class="sa-narrow">
       <h2 id="sa-swiatlo">Światło Pravalinskiego</h2>
@@ -367,19 +366,19 @@ ID filmów: BB8wbwyts4o (Dtekk), beYb4OWycj4 (Olga Markowska), nA7_nOrPWsI (Bota
     <p class="sa-narrow">Salon potrafi być kameralny, ale umie też wyjść do parku, do galerii, a&nbsp;nawet na stadion.</p>
     <div class="sa-trzy">
       <div>
-        <div class="sa-foto">Zdjęcie: Centralny Salon Ambientu</div>
+        <img class="sa-foto" src="images/centralny-salon-ambientu.jpg" alt="Centralny Salon Ambientu" loading="lazy">
         <h3>Centralny Salon Ambientu</h3>
         <span class="sa-meta">Co roku podczas Up To Date Festival</span>
         <p>Kulminacja całego roku Salonów. Odbywa się podczas festiwalu, zanim ruszą główne sceny. Przez lata jego domem była Aula Magna Pałacu Branickich. W&nbsp;2026 roku przenieśliśmy go do Galerii Arsenał Elektrownia, gdzie ambient spotkał się ze sztuką współczesną. Miejsc jest niewiele, więc wejściówek często nie ma już na miejscu.</p>
       </div>
       <div>
-        <div class="sa-foto">Zdjęcie: Pierwszy Stadion Ambientu na Chorten Arenie</div>
+        <img class="sa-foto" src="images/stadion-ambientu.jpg" alt="Pierwszy Stadion Ambientu na Chorten Arenie" loading="lazy">
         <h3>Stadion Ambientu</h3>
         <span class="sa-meta">29.05.2025, Chorten Arena, Białystok</span>
         <p>Ambient na stadionie piłkarskim? Czemu nie. Pierwszym Stadionem Ambientu otworzyliśmy 16. edycję Up To Date Festival. Publiczność rozsiadła się na murawie Chorten Areny, a&nbsp;zagrali Fennesz, Barker i&nbsp;Pejzaż.</p>
       </div>
       <div>
-        <div class="sa-foto">Zdjęcie: Ambient Park, ludzie na kocach w&nbsp;parku</div>
+        <img class="sa-foto" src="images/ambient-park.jpg" alt="Ambient Park, ludzie na kocach w&nbsp;parku" loading="lazy">
         <h3>Ambient Park</h3>
         <span class="sa-meta">Aleja Ambientowa, Białystok</span>
         <p>Salon pod gołym niebem, w&nbsp;Parku Konstytucji 3 Maja, na Alei Ambientowej. Aleja powstała z&nbsp;naszej inicjatywy, a&nbsp;Miasto oficjalnie nadało jej tę nazwę. Pierwszy Ambient Park zrobiliśmy w&nbsp;2011 roku. Wstęp jest wolny, muzyka gra cały dzień, są zajęcia dla dzieci, joga, a&nbsp;wieczorem film pod gwiazdami.</p>
@@ -394,15 +393,15 @@ ID filmów: BB8wbwyts4o (Dtekk), beYb4OWycj4 (Olga Markowska), nA7_nOrPWsI (Bota
     <h2 id="sa-realizacje">Jak to u&nbsp;nas wygląda</h2>
     <p class="sa-narrow">Kilka realizacji, z&nbsp;których jesteśmy dumni. Także takich, w&nbsp;których marki pokazały swoje produkty po naszemu.</p>
     <div class="sa-galeria">
-      <figure class="sa-duze"><div class="sa-foto">Zdjęcie: Aula Magna Pałacu Branickich w&nbsp;świetle Salonu</div><figcaption><b>Pałac Branickich</b>Centralny Salon Ambientu w&nbsp;Auli Magna.</figcaption></figure>
-      <figure><div class="sa-foto">Zdjęcie: Rrose z&nbsp;gongiem</div><figcaption><b>Rrose i&nbsp;gong</b>Podpis do uzupełnienia.</figcaption></figure>
-      <figure><div class="sa-foto">Zdjęcie: dywany Agnella</div><figcaption><b>Dywany Agnella</b>Na nasze dziesięciolecie zaprojektowała je dla nas Agnella, marka z&nbsp;Białegostoku. Tak jak my.</figcaption></figure>
-      <figure><div class="sa-foto">Zdjęcie: olejki Harmony Oils na Salonie</div><figcaption><b>Olejki Harmony Oils</b>Zapach, który zostaje w&nbsp;pamięci razem z&nbsp;muzyką.</figcaption></figure>
-      <figure><div class="sa-foto">Zdjęcie: instalacja Anastazji</div><figcaption><b>Instalacja Anastazji</b>Tak marka może zbudować własną instalację ze swoim produktem.</figcaption></figure>
+      <figure class="sa-duze"><img class="sa-foto" src="images/palac-branickich-aula-magna.jpg" alt="Aula Magna Pałacu Branickich w&nbsp;świetle Salonu" loading="lazy"><figcaption><b>Pałac Branickich</b>Centralny Salon Ambientu w&nbsp;Auli Magna.</figcaption></figure>
+      <figure><img class="sa-foto" src="images/rrose-gong.jpg" alt="Rrose z&nbsp;gongiem" loading="lazy"><figcaption><b>Rrose i&nbsp;gong</b>Podpis do uzupełnienia.</figcaption></figure>
+      <figure><img class="sa-foto" src="images/dywany-agnella.jpg" alt="dywany Agnella" loading="lazy"><figcaption><b>Dywany Agnella</b>Na nasze dziesięciolecie zaprojektowała je dla nas Agnella, marka z&nbsp;Białegostoku. Tak jak my.</figcaption></figure>
+      <figure><img class="sa-foto" src="images/harmony-oils.jpg" alt="olejki Harmony Oils na Salonie" loading="lazy"><figcaption><b>Olejki Harmony Oils</b>Zapach, który zostaje w&nbsp;pamięci razem z&nbsp;muzyką.</figcaption></figure>
+      <figure><img class="sa-foto" src="images/instalacja-anastazji.jpg" alt="instalacja Anastazji" loading="lazy"><figcaption><b>Instalacja Anastazji</b>Tak marka może zbudować własną instalację ze swoim produktem.</figcaption></figure>
       <figure><div class="sa-foto">Zdjęcie: Opera i&nbsp;Filharmonia Podlaska</div><figcaption><b>Opera i&nbsp;Filharmonia Podlaska</b>Salon na wielkiej scenie.</figcaption></figure>
-      <figure><div class="sa-foto">Zdjęcie: Salon w&nbsp;teatrze</div><figcaption><b>Teatr</b>Podpis do uzupełnienia.</figcaption></figure>
-      <figure><div class="sa-foto">Zdjęcie: sztuka wizualna i&nbsp;muzyka na Salonie</div><figcaption><b>Sztuka i&nbsp;muzyka</b>Wizualizacje, wystawy i&nbsp;koncerty w&nbsp;jednej przestrzeni.</figcaption></figure>
-      <figure><div class="sa-foto">Zdjęcie: Salon w&nbsp;zabytkowym wnętrzu</div><figcaption><b>Do uzupełnienia</b>Podpis do uzupełnienia.</figcaption></figure>
+      <figure><img class="sa-foto" src="images/salon-w-teatrze.jpg" alt="Salon w&nbsp;teatrze" loading="lazy"><figcaption><b>Teatr</b>Podpis do uzupełnienia.</figcaption></figure>
+      <figure><img class="sa-foto" src="images/sztuka-i-muzyka.jpg" alt="sztuka wizualna i&nbsp;muzyka na Salonie" loading="lazy"><figcaption><b>Sztuka i&nbsp;muzyka</b>Wizualizacje, wystawy i&nbsp;koncerty w&nbsp;jednej przestrzeni.</figcaption></figure>
+      <figure><img class="sa-foto" src="images/zabytkowe-wnetrze.jpg" alt="Salon w&nbsp;zabytkowym wnętrzu" loading="lazy"><figcaption><b>Do uzupełnienia</b>Podpis do uzupełnienia.</figcaption></figure>
     </div>
   </div>
 </section>
