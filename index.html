@@ -233,6 +233,27 @@
     .sa-cytat { margin-top: 80px; }
     .sa-kontakt .sa-kv { display: none; }
   }
+  /* ---------- jadący pasek partnerów ---------- */
+  .sa-tasma { overflow: hidden; padding-block: 40px; background: var(--canvas); }
+  .sa-tasma__tor { display: flex; width: max-content; mix-blend-mode: multiply; animation: sa-jedzie 45s linear infinite; }
+  .sa-tasma:hover .sa-tasma__tor { animation-play-state: paused; }
+  .sa-pasek { list-style: none; margin: 0; padding: 0; display: flex; flex: none; align-items: center; }
+  .sa-pasek li { flex: none; display: flex; align-items: center; height: 56px; margin: 0 80px 0 0; }
+  .sa-pasek img { display: block; height: var(--h); width: auto; max-width: none; filter: grayscale(1); opacity: .85; }
+  .sa-ukryty { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  @keyframes sa-jedzie { to { transform: translateX(-25%); } }
+  @media (max-width: 900px) {
+    .sa-tasma { padding-block: 28px; }
+    .sa-tasma__tor { animation-duration: 32s; }
+    .sa-pasek li { height: 44px; margin-right: 52px; }
+    .sa-pasek img { height: calc(var(--h) * .8); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .sa-tasma__tor { animation: none; width: auto; }
+    .sa-pasek { flex: 1; flex-wrap: wrap; justify-content: center; gap: 24px 0; padding-inline: 20px; }
+    .sa-pasek[aria-hidden] { display: none; }
+    .sa-pasek li { margin-inline: 24px; }
+  }
 </style>
 </head>
 <body class="sa">
@@ -458,6 +479,56 @@
       <div class="sa-glos"><blockquote>Tu wstawimy zdanie od Teatru Komuna Warszawa.</blockquote><b>Teatr Komuna Warszawa</b></div>
       <div class="sa-glos"><blockquote>Tu wstawimy zdanie od Muzeum Pamięci Sybiru.</blockquote><b>Muzeum Pamięci Sybiru, Białystok</b></div>
       <div class="sa-glos"><blockquote>Tu wstawimy zdanie od Muzeum POLIN.</blockquote><b>Muzeum Historii Żydów Polskich POLIN</b></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PARTNERZY ============ -->
+<section class="sa-sec sa-partnerzy" aria-labelledby="sa-partnerzy" style="padding-top:0">
+  <h2 id="sa-partnerzy" class="sa-ukryty">Współpracowali z&nbsp;nami</h2>
+  <!-- Lista powtórzona 4 razy, żeby taśma jechała bez przerwy. Zmieniając logo, zmień je w każdej kopii. -->
+  <div class="sa-tasma">
+    <div class="sa-tasma__tor">
+      <ul class="sa-pasek">
+        <li><img src="images/logos/electrum.svg" alt="Electrum" style="--h:22px"></li>
+        <li><img src="images/logos/agnella.svg" alt="Agnella" style="--h:29px"></li>
+        <li><img src="images/logos/harmony-oils.svg" alt="Harmony Oils" style="--h:40px"></li>
+        <li><img src="images/logos/muzeum-pamieci-sybiru.svg" alt="Muzeum Pamięci Sybiru" style="--h:23px"></li>
+        <li><img src="images/logos/ikm.png" alt="Instytut Kultury Miejskiej w Gdańsku" style="--h:40px"></li>
+        <li><img src="images/logos/galeria-arsenal.svg" alt="Galeria Arsenał w Białymstoku" style="--h:24px"></li>
+        <li><img src="images/logos/oifp.svg" alt="Opera i Filharmonia Podlaska" style="--h:54px"></li>
+        <li><img src="images/logos/miasto-bialystok.svg" alt="Miasto Białystok" style="--h:44px"></li>
+      </ul>
+      <ul class="sa-pasek" aria-hidden="true">
+        <li><img src="images/logos/electrum.svg" alt="" style="--h:22px"></li>
+        <li><img src="images/logos/agnella.svg" alt="" style="--h:29px"></li>
+        <li><img src="images/logos/harmony-oils.svg" alt="" style="--h:40px"></li>
+        <li><img src="images/logos/muzeum-pamieci-sybiru.svg" alt="" style="--h:23px"></li>
+        <li><img src="images/logos/ikm.png" alt="" style="--h:40px"></li>
+        <li><img src="images/logos/galeria-arsenal.svg" alt="" style="--h:24px"></li>
+        <li><img src="images/logos/oifp.svg" alt="" style="--h:54px"></li>
+        <li><img src="images/logos/miasto-bialystok.svg" alt="" style="--h:44px"></li>
+      </ul>
+      <ul class="sa-pasek" aria-hidden="true">
+        <li><img src="images/logos/electrum.svg" alt="" style="--h:22px"></li>
+        <li><img src="images/logos/agnella.svg" alt="" style="--h:29px"></li>
+        <li><img src="images/logos/harmony-oils.svg" alt="" style="--h:40px"></li>
+        <li><img src="images/logos/muzeum-pamieci-sybiru.svg" alt="" style="--h:23px"></li>
+        <li><img src="images/logos/ikm.png" alt="" style="--h:40px"></li>
+        <li><img src="images/logos/galeria-arsenal.svg" alt="" style="--h:24px"></li>
+        <li><img src="images/logos/oifp.svg" alt="" style="--h:54px"></li>
+        <li><img src="images/logos/miasto-bialystok.svg" alt="" style="--h:44px"></li>
+      </ul>
+      <ul class="sa-pasek" aria-hidden="true">
+        <li><img src="images/logos/electrum.svg" alt="" style="--h:22px"></li>
+        <li><img src="images/logos/agnella.svg" alt="" style="--h:29px"></li>
+        <li><img src="images/logos/harmony-oils.svg" alt="" style="--h:40px"></li>
+        <li><img src="images/logos/muzeum-pamieci-sybiru.svg" alt="" style="--h:23px"></li>
+        <li><img src="images/logos/ikm.png" alt="" style="--h:40px"></li>
+        <li><img src="images/logos/galeria-arsenal.svg" alt="" style="--h:24px"></li>
+        <li><img src="images/logos/oifp.svg" alt="" style="--h:54px"></li>
+        <li><img src="images/logos/miasto-bialystok.svg" alt="" style="--h:44px"></li>
+      </ul>
     </div>
   </div>
 </section>
