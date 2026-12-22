@@ -82,8 +82,8 @@
   .sa-hero h1 { font-size: clamp(56px, 11vw, 160px); }
   .sa .sa-hero__lead { margin-top: 32px; max-width: 40ch; font-size: clamp(20px, 1.9vw, 26px); line-height: 1.25; font-weight: 400; }
   .sa-pas { display: block; width: 100%; height: min(85vh, 56vw); min-height: 320px; object-fit: cover; }
-  .sa-hero__foot { margin-top: 40px; display: flex; flex-wrap: wrap; gap: 16px 48px; align-items: center; }
-  .sa-hero__foot p { margin: 0; max-width: 44ch; font-size: 16px; }
+  .sa-hero__foot { margin-top: 32px; max-width: 700px; display: flex; flex-wrap: wrap; gap: 20px 40px; align-items: center; }
+  .sa-hero__foot p { margin: 0; max-width: 56ch; font-size: 16px; }
 
   /* ---------- sekcje ---------- */
   .sa-sec { padding-block: 120px; }
@@ -145,7 +145,7 @@
   .sa-ev--warszawa  { --c: #f9dd86; --g: #fff6d2; }
   .sa-ev--gdansk    { --c: #d3a1a2; --g: #fcc1b3; }
   .sa-cytat-jd { border-left: 2px solid var(--ink); padding-left: 18px; font-size: 20px; line-height: 1.35; }
-  .sa-poza { padding-block: 56px 0; }
+  .sa-poza { padding-block: 56px 72px; }
 
   /* ---------- światło ---------- */
   .sa-swiatlo { background: #000; color: #fff; position: relative; overflow: hidden; isolation: isolate; }
@@ -185,7 +185,7 @@
   .sa-osoba { border-top: 2px solid var(--ink); padding-top: 20px; }
   .sa-osoba h3 { font-size: 22px; }
   .sa-osoba p { margin: 6px 0 14px; }
-  .sa-osoba a { display: block; font-size: 20px; }
+  .sa-osoba a { display: block; width: fit-content; padding-block: 6px; font-size: 20px; }
 
   .sa-stopka { padding-block: 48px; font-size: 13px; line-height: 1.5; }
   .sa-stopka__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
@@ -231,7 +231,7 @@
   .sa-formy div { border-top: 1px solid var(--ink); padding-top: 14px; }
   .sa-formy__cala { grid-column: 1 / -1; }
   .sa-formy b { font-family: var(--head); font-weight: 700; text-transform: uppercase; font-size: 14px; display: block; margin-bottom: 4px; }
-  .sa-cena { margin-top: 28px; font-family: var(--font); font-weight: 500; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.25; }
+  .sa p.sa-cena { margin-top: 28px; font-family: var(--font); font-weight: 500; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.25; }
 
   /* ---------- liczby ---------- */
   .sa .sa-haslo { font-family: var(--font); font-weight: 400; font-size: clamp(32px, 4.1vw, 58px); line-height: 1.08; letter-spacing: -0.015em; margin: 0; text-wrap: balance; }
@@ -303,7 +303,8 @@
     <p class="sa-hero__lead">Przestrzeń wyciszenia, reżyseria światła i&nbsp;muzyka kontemplacyjna, która redefiniuje sposób odbioru koncertu. Od 2014 roku tworzymy immersyjny format spotkań ze sztuką dźwięku, gotowy do wprowadzenia do teatrów, galerii i&nbsp;instytucji kultury.</p>
     <div class="sa-hero__foot">
       <a class="sa-cta" href="#kontakt">Zaproś Salon do siebie <span aria-hidden="true">→</span></a>
-      <p>Teatr, muzeum, plaża, a&nbsp;nawet stadion – nasz format dopasowuje się do każdej przestrzeni. Zaplanujmy razem następny Salon Ambientu w&nbsp;Twojej przestrzeni.</p>
+      <a class="sa-cta" href="#razem">Zobacz formy współpracy i&nbsp;budżet <span aria-hidden="true">→</span></a>
+      <p>Teatr, muzeum, plaża, a&nbsp;nawet stadion – nasz format dopasowuje się do każdej przestrzeni. Zaplanujmy razem następny Salon Ambientu u&nbsp;Ciebie.</p>
     </div>
   </div>
 </header>
@@ -339,7 +340,7 @@
       <p class="sa-haslo">Paradoks Salonów Ambientu polega na tym, że dają ludziom wyciszenie, ale o&nbsp;wydarzeniu jest naprawdę głośno.</p>
     </div>
     <div class="sa-liczby" style="margin-bottom:0">
-      <div class="sa-liczba"><b>100+</b>zrealizowanych Salonów Ambientu od 2014 roku</div>
+      <div class="sa-liczba"><b>100+</b>zrealizowanych Salonów Ambientu od&nbsp;2014&nbsp;roku</div>
       <div class="sa-liczba"><b>12 lat</b>doświadczenia w&nbsp;tworzeniu wydarzeń uważnego słuchania</div>
       <div class="sa-liczba"><b>50&nbsp;000+</b>uczestników i&nbsp;odbiorców naszych wydarzeń</div>
     </div>
@@ -352,8 +353,8 @@
   <div class="sa-wrap sa-rok__head">
     <h2 id="sa-rok">2026: pięć Salonów o&nbsp;dobrostanie</h2>
     <div class="sa-rok__opis">
-      <p>W&nbsp;tym roku po raz pierwszy poświęciliśmy cały cykl jednemu tematowi: dobrostanowi. Każdy Salon podejmował inny jego aspekt, od odpoczynku w&nbsp;naturze po zdrowie psychiczne. To sprawy, o&nbsp;których mówi się za mało, a&nbsp;które dotyczą każdego z&nbsp;nas. Cykl dofinansował Minister Kultury i&nbsp;Dziedzictwa Narodowego w&nbsp;ramach programu „Muzyka”.</p>
-      <p style="margin:0">Doszły też dwie nowe rzeczy. Wieczory prowadzili młodzi aktorzy i&nbsp;aktorki, a&nbsp;w każdym miejscu stawała instalacja świetlna zaprojektowana przez Aliaksandra Pravalinskiego.</p>
+      <p>W&nbsp;2026 roku po raz pierwszy poświęciliśmy cały cykl jednemu tematowi: dobrostanowi. Każdy Salon podejmował inny jego aspekt, od odpoczynku w&nbsp;naturze po zdrowie psychiczne. To sprawy, o&nbsp;których mówi się za mało, a&nbsp;które dotyczą każdego z&nbsp;nas. Cykl dofinansował Minister Kultury i&nbsp;Dziedzictwa Narodowego w&nbsp;ramach programu „Muzyka”.</p>
+      <p style="margin:0">Doszły też dwie nowe rzeczy. Wieczory prowadzili młodzi aktorzy i&nbsp;aktorki, a&nbsp;w&nbsp;każdym miejscu stawała instalacja świetlna zaprojektowana przez Aliaksandra Pravalinskiego.</p>
     </div>
   </div>
 
@@ -459,7 +460,7 @@
     </div>
     <div class="sa-narrow">
       <h2 id="sa-swiatlo">Światło Pravalinskiego</h2>
-      <p>Od tego roku każdemu Salonowi towarzyszy instalacja świetlna, którą zaprojektował Aliaksandr Pravalinski. To malarz, grafik i&nbsp;uznany reżyser światła, absolwent warszawskiej ASP. Pracował przy ponad 50 spektaklach, m.in. z&nbsp;Grzegorzem Jarzyną, Eweliną Marciniak i&nbsp;Jakubem Skrzywankiem, w&nbsp;TR Warszawa, Nowym Teatrze czy Operze w&nbsp;Göteborgu.</p>
+      <p>Od 2026 roku każdemu Salonowi towarzyszy instalacja świetlna, którą zaprojektował Aliaksandr Pravalinski. To malarz, grafik i&nbsp;uznany reżyser światła, absolwent warszawskiej ASP. Pracował przy ponad 50 spektaklach, m.in. z&nbsp;Grzegorzem Jarzyną, Eweliną Marciniak i&nbsp;Jakubem Skrzywankiem, w&nbsp;TR Warszawa, Nowym Teatrze czy Operze w&nbsp;Göteborgu.</p>
       <p>Razem z&nbsp;Janem Baszakiem zdobył nagrodę Boska Komedia za scenografię do spektaklu „Niepokój przychodzi o&nbsp;zmierzchu”.</p>
       <p>Instalację według projektu Pravalinskiego zbudował Mateusz Puzanowski z&nbsp;naszego zespołu. Jest ona stałą częścią każdego Salonu, także tego, który przygotujemy u&nbsp;Ciebie.</p>
     </div>
