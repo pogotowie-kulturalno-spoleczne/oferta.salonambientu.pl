@@ -73,7 +73,7 @@
   .sa-kv__pillglow { inset: 7.6% 20.4%; border-radius: 999px; background: var(--glow); filter: blur(min(2.6vw, 30px)); animation: sa-oddech 9s ease-in-out infinite alternate; }
   .sa-kv__pill { inset: 12.5% 27.4%; border-radius: 999px; background: var(--canvas); }
   @keyframes sa-oddech { from { opacity: .65; } to { opacity: 1; } }
-  @media (prefers-reduced-motion: reduce) { .sa-kv__pillglow { animation: none; } }
+  @media (prefers-reduced-motion: reduce) { .sa-kv__pillglow { animation: none; } .sa .sa-kar { transition: none; } }
 
   /* ---------- hero ---------- */
   .sa-hero { position: relative; background: var(--canvas); min-height: 100svh; overflow: hidden; display: flex; align-items: flex-end; isolation: isolate; }
@@ -108,7 +108,7 @@
   .sa-film iframe { aspect-ratio: 16 / 9; width: 100%; height: auto; border: 0; display: block; }
 
   /* ---------- 2026 ---------- */
-  .sa-rok__head { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: end; }
+  .sa-rok__head { padding-bottom: 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: end; }
   .sa-ev { --c: #c6b2cd; --g: #ffd1c8; background: var(--c); padding-block: 72px; }
   .sa-ev__grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 64px; align-items: start; }
   .sa-ev__top { display: flex; justify-content: space-between; gap: 24px; margin-bottom: 28px; }
@@ -119,6 +119,22 @@
   .sa-sklad small { font-family: var(--font); font-size: 1.05em; font-weight: 400; font-style: italic; text-transform: none; }
   .sa-ev .sa-foto { box-shadow: 0 0 60px 10px var(--g); outline-color: rgba(21,0,21,.25); background: var(--g); margin-bottom: 28px; }
   .sa-ev img.sa-foto { box-shadow: 0 0 24px 6px var(--g), 0 0 90px 30px var(--g); }
+  /* karuzela Salonów */
+  .sa-kar { display: flex; overflow-x: auto; overflow-y: hidden; transition: height .35s ease; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; }
+  .sa-kar::-webkit-scrollbar { display: none; }
+  .sa-kar:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; }
+  .sa-kar .sa-ev { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; scroll-snap-stop: always; overflow: hidden; }
+  .sa-kar .sa-ev__grid > :first-child { position: relative; z-index: 1; } /* poświata zdjęcia nie przykrywa nazwisk */
+  .sa-kar__nav { display: flex; justify-content: space-between; align-items: center; gap: 24px; padding-bottom: 20px; }
+  .sa-kar__miasta { display: flex; flex-wrap: wrap; gap: 4px 28px; }
+  .sa-kar__nav button { font-family: var(--head); font-weight: 600; color: var(--ink); background: none; border: 0; border-radius: 0; padding: 10px 0; cursor: pointer; }
+  .sa-kar__miasta button { font-size: 16px; text-transform: uppercase; border-bottom: 2px solid transparent; }
+  .sa-kar__miasta button:hover, .sa-kar__miasta button[aria-current] { border-color: var(--ink); }
+  .sa-kar__strzalki { display: flex; gap: 8px; flex: none; }
+  .sa-kar__strzalki button { width: 48px; height: 48px; padding: 0; font-size: 20px; border: 2px solid var(--ink); }
+  .sa-kar__strzalki button:hover:not(:disabled) { background: var(--ink); color: #fff; }
+  .sa-kar__strzalki button:disabled { opacity: .3; cursor: default; }
+  .sa-kar__nav button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
   .sa-ev--wasilkow  { --c: #c6b2cd; --g: #ffd1c8; }
   .sa-ev--chalupy   { --c: #cba3a3; --g: #f5c4b3; }
   .sa-ev--choroszcz { --c: #88ab75; --g: #efffe0; }
@@ -228,6 +244,10 @@
     .sa-sec { padding-block: 80px; }
     .sa-ev { padding-block: 56px; }
     .sa-intro, .sa-rok__head, .sa-ev__grid, .sa-swiatlo__grid, .sa-dwa, .sa-cytat, .sa-osoby, .sa-stopka__grid { grid-template-columns: 1fr; gap: 36px; }
+    .sa-kar .sa-ev { flex-basis: 90%; }
+    .sa-kar__strzalki { display: none; }
+    .sa-kar__miasta { gap: 0 18px; }
+    .sa-kar__miasta button { font-size: 14px; }
     .sa-hero .sa-kv { right: -18vw; top: 4vh; width: 78vw; }
     .sa-miejsca { columns: 1; }
     .sa-droga { padding: 32px 24px; }
@@ -267,7 +287,7 @@
     <p class="sa-hero__lead">Przestrzeń wyciszenia, reżyseria światła i&nbsp;muzyka kontemplacyjna, która redefiniuje sposób odbioru koncertu. Od 2014 roku tworzymy immersyjny format spotkań ze sztuką dźwięku, gotowy do wprowadzenia do teatrów, galerii i&nbsp;instytucji kultury.</p>
     <div class="sa-hero__foot">
       <a class="sa-cta" href="#kontakt">Zaproś Salon do siebie <span aria-hidden="true">→</span></a>
-      <p>Teatr, muzeum, plaża, a&nbsp;nawet stadion – nasz format dopasowuje się do każdej przestrzeni. Zaplanujmy razem następny Salon Ambientu w&nbsp;Twojej instytucji.</p>
+      <p>Teatr, muzeum, plaża, a&nbsp;nawet stadion – nasz format dopasowuje się do każdej przestrzeni. Zaplanujmy razem następny Salon Ambientu w&nbsp;Twojej przestrzeni.</p>
     </div>
   </div>
 </header>
@@ -283,7 +303,7 @@
     <div>
       <h2 id="sa-czym">Sztuka zatrzymania</h2>
       <p class="sa-big">W&nbsp;świecie nadmiaru i&nbsp;pośpiechu od 12 lat tworzymy przestrzeń realnego zatrzymania. Zamiast biernego odbioru koncertu uczestnicy leżą na dywanach w&nbsp;miękkim świetle i&nbsp;doświadczają dźwięku w&nbsp;pełnym skupieniu. Na scenach Salonów zagrało już ponad 130 polskich i&nbsp;międzynarodowych twórców.</p>
-      <p>To sprawdzony format: sale są pełne, a&nbsp;na Salony przychodzą zarówno stali słuchacze ambientu i&nbsp;muzyki eksperymentalnej, jak i&nbsp;osoby, które przychodzą się wyciszyć.</p>
+      <p>To sprawdzony format: sale są pełne, a&nbsp;na Salony przychodzą zarówno stali słuchacze ambientu i&nbsp;muzyki eksperymentalnej, jak i&nbsp;osoby, które po prostu chcą się wyciszyć.</p>
       <img class="sa-foto" src="images/publicznosc-na-dywanach.jpg" alt="publiczność leżąca na dywanach podczas Salonu" loading="lazy" style="margin-top:32px">
     </div>
     <ul class="sa-zasady">
@@ -308,29 +328,30 @@
   </div>
 </section>
 
-<!-- ============ FILMY ============ -->
-<section class="sa-film" aria-labelledby="sa-filmy">
-  <div class="sa-wrap">
-    <h2 id="sa-filmy">The Art of Ambient</h2>
-    <p class="sa-film__opis">Artyści, którzy grają na Salonach, opowiadają o&nbsp;ambiencie po swojemu.</p>
-    <iframe src="https://www.youtube-nocookie.com/embed/BB8wbwyts4o" title="The Art of Ambient: Dtekk" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-    <div class="sa-filmy">
-      <iframe src="https://www.youtube-nocookie.com/embed/beYb4OWycj4" title="The Art of Ambient: Olga Markowska" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-      <iframe src="https://www.youtube-nocookie.com/embed/nA7_nOrPWsI" title="The Art of Ambient: Botanica" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-      <iframe src="https://www.youtube-nocookie.com/embed/KaSdbG-m7BQ" title="Dtekk o muzyce ambient" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-    </div>
-  </div>
-</section>
-
 <!-- ============ ROK 2026 ============ -->
 <section aria-labelledby="sa-rok">
-  <div class="sa-wrap sa-rok__head" style="padding-block:120px 72px">
+  <div class="sa-wrap sa-rok__head">
     <h2 id="sa-rok" style="font-size:clamp(32px,3.8vw,56px);margin:0">2026: pięć Salonów o&nbsp;dobrostanie</h2>
     <div>
       <p>W&nbsp;tym roku po raz pierwszy poświęciliśmy cały cykl jednemu tematowi: dobrostanowi. Każdy Salon podejmował inny jego aspekt, od odpoczynku w&nbsp;naturze po zdrowie psychiczne. To sprawy, o&nbsp;których mówi się za mało, a&nbsp;które dotyczą każdego z&nbsp;nas. Cykl dofinansował Minister Kultury i&nbsp;Dziedzictwa Narodowego w&nbsp;ramach programu „Muzyka”.</p>
       <p style="margin:0">Doszły też dwie nowe rzeczy. Wieczory prowadzili młodzi aktorzy i&nbsp;aktorki, a&nbsp;w każdym miejscu stawała instalacja świetlna Aliaksandra Pravalinskiego.</p>
     </div>
   </div>
+
+  <div class="sa-wrap sa-kar__nav">
+    <div class="sa-kar__miasta">
+      <button type="button" aria-current="true">Wasilków</button>
+      <button type="button">Chałupy</button>
+      <button type="button">Choroszcz</button>
+      <button type="button">Warszawa</button>
+      <button type="button">Gdańsk</button>
+    </div>
+    <div class="sa-kar__strzalki">
+      <button type="button" data-krok="-1" aria-label="Poprzedni Salon" disabled>←</button>
+      <button type="button" data-krok="1" aria-label="Następny Salon">→</button>
+    </div>
+  </div>
+  <div class="sa-kar" tabindex="0" role="region" aria-label="Salony 2026, przewijaj w bok">
 
   <article class="sa-ev sa-ev--wasilkow">
     <div class="sa-wrap sa-ev__grid">
@@ -403,6 +424,8 @@
       </div>
     </div>
   </article>
+
+  </div>
 
   <div class="sa-wrap sa-poza"><p class="sa-narrow sa-big">Do tego Poznański Salon w&nbsp;Pawilonie, Syberyjski Salon w&nbsp;Muzeum Pamięci Sybiru, Centralny Salon podczas Up To Date Festival i&nbsp;jeszcze kilka innych.</p><p style="margin-top:24px"><a class="sa-cta" href="#razem">Zobacz, co możemy zrobić razem <span aria-hidden="true">→</span></a></p></div>
 </section>
@@ -561,8 +584,22 @@
   </div>
 </section>
 
+<!-- ============ FILMY ============ -->
+<section class="sa-film" aria-labelledby="sa-filmy">
+  <div class="sa-wrap">
+    <h2 id="sa-filmy">The Art of Ambient</h2>
+    <p class="sa-film__opis">Artyści, którzy grają na Salonach, opowiadają o&nbsp;ambiencie po swojemu.</p>
+    <iframe src="https://www.youtube-nocookie.com/embed/BB8wbwyts4o" title="The Art of Ambient: Dtekk" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+    <div class="sa-filmy">
+      <iframe src="https://www.youtube-nocookie.com/embed/beYb4OWycj4" title="The Art of Ambient: Olga Markowska" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      <iframe src="https://www.youtube-nocookie.com/embed/nA7_nOrPWsI" title="The Art of Ambient: Botanica" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      <iframe src="https://www.youtube-nocookie.com/embed/KaSdbG-m7BQ" title="Dtekk o muzyce ambient" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
 <!-- ============ WSPÓŁPRACA ============ -->
-<section class="sa-sec" id="razem" aria-labelledby="sa-razem" style="padding-top:0">
+<section class="sa-sec" id="razem" aria-labelledby="sa-razem">
   <div class="sa-wrap">
     <div class="sa-narrow">
       <h2 id="sa-razem">Zaplanujmy wspólny Salon</h2>
@@ -639,5 +676,46 @@
   </div>
 </footer>
 
+<script>
+/* karuzela Salonów 2026 */
+(() => {
+  const tor = document.querySelector('.sa-kar'), slajdy = [...tor.children];
+  const miasta = [...document.querySelectorAll('.sa-kar__miasta button')];
+  const strzalki = [...document.querySelectorAll('.sa-kar__strzalki button')];
+  const cel = n => Math.min(slajdy[n].offsetLeft - slajdy[0].offsetLeft, tor.scrollWidth - tor.clientWidth);
+  let i = 0, czekaj;
+  /* wysokość karuzeli = wysokość aktualnego Salonu, bez pustego miejsca pod krótszymi opisami */
+  const wysokosc = () => {
+    const st = getComputedStyle(slajdy[i]);
+    tor.style.height = Math.ceil(slajdy[i].firstElementChild.offsetHeight + parseFloat(st.paddingTop) + parseFloat(st.paddingBottom)) + 'px';
+  };
+  const zaznacz = n => {
+    i = n;
+    miasta.forEach((b, k) => k === n ? b.setAttribute('aria-current', 'true') : b.removeAttribute('aria-current'));
+    strzalki[0].disabled = n === 0;
+    strzalki[1].disabled = n === slajdy.length - 1;
+  };
+  const idz = n => {
+    zaznacz(n);
+    tor.scrollTo({ left: cel(n), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  };
+  miasta.forEach((b, k) => b.addEventListener('click', () => idz(k)));
+  strzalki.forEach(b => b.addEventListener('click', () => idz(i + Number(b.dataset.krok))));
+  tor.addEventListener('scroll', () => {
+    clearTimeout(czekaj);
+    /* dopiero gdy przewijanie ustanie: zmiana wysokości w trakcie wybija przyciąganie z rytmu */
+    czekaj = setTimeout(() => {
+      zaznacz(slajdy.reduce((a, _, k) => Math.abs(cel(k) - tor.scrollLeft) < Math.abs(cel(a) - tor.scrollLeft) ? k : a, 0));
+      wysokosc();
+    }, 120);
+  }, { passive: true });
+  /* po załadowaniu i po zmianie szerokości okna zostań na tym samym Salonie */
+  const obserwator = new ResizeObserver(() => {
+    wysokosc();
+    tor.scrollTo({ left: cel(i), behavior: 'instant' });
+  });
+  slajdy.forEach(a => obserwator.observe(a.firstElementChild));
+})();
+</script>
 </body>
 </html>
