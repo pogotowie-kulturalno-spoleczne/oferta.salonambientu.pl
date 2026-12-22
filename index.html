@@ -108,7 +108,11 @@
   .sa-film iframe { aspect-ratio: 16 / 9; width: 100%; height: auto; border: 0; display: block; }
 
   /* ---------- 2026 ---------- */
-  .sa-rok__head { padding-bottom: 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: end; }
+  .sa-rok__gora { background: #c6b2cd; padding-top: 112px; }
+  .sa-rok__head { padding-bottom: 48px; }
+  .sa .sa-rok h2 { font-size: clamp(34px, 5.6vw, 80px); line-height: 1.08; margin-bottom: 40px; }
+  .sa-rok__opis { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+  .sa-rok__opis p { margin: 0; }
   .sa-ev { --c: #c6b2cd; --g: #ffd1c8; background: var(--c); padding-block: 72px; }
   .sa-ev__grid { display: grid; grid-template-columns: 1.15fr 1fr; gap: 64px; align-items: start; }
   .sa-ev__top { display: flex; justify-content: space-between; gap: 24px; margin-bottom: 28px; }
@@ -206,9 +210,9 @@
   /* ---------- realizacje ---------- */
   .sa-galeria { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 20px; margin-top: 48px; }
   .sa-galeria figure { margin: 0; }
-  .sa-galeria figure.sa-duze { grid-column: span 2; grid-row: span 2; }
+  .sa-galeria figure.sa-duze { grid-column: span 2; grid-row: span 2; display: flex; flex-direction: column; }
   .sa-galeria .sa-foto { aspect-ratio: 1 / 1; }
-  .sa-galeria figure.sa-duze .sa-foto { aspect-ratio: auto; height: calc(100% - 60px); min-height: 300px; }
+  .sa-galeria figure.sa-duze .sa-foto { aspect-ratio: auto; flex: 1 1 0; height: 0; min-height: 300px; }
   .sa-galeria figcaption { font-size: 15px; line-height: 1.35; margin-top: 10px; }
   .sa-galeria figcaption b { font-family: var(--head); font-weight: 700; text-transform: uppercase; font-size: 13px; display: block; margin-bottom: 2px; }
   .sa-kafel__in { display: flex; flex-direction: column; justify-content: center; gap: 10px; aspect-ratio: 1 / 1; padding: 20px; background: #000; color: #fff !important; text-decoration: none; }
@@ -225,11 +229,15 @@
   /* ---------- cena, formy współpracy ---------- */
   .sa-formy { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 32px; margin-top: 40px; max-width: 900px; }
   .sa-formy div { border-top: 1px solid var(--ink); padding-top: 14px; }
+  .sa-formy__cala { grid-column: 1 / -1; }
   .sa-formy b { font-family: var(--head); font-weight: 700; text-transform: uppercase; font-size: 14px; display: block; margin-bottom: 4px; }
   .sa-cena { margin-top: 28px; font-family: var(--font); font-weight: 500; font-size: clamp(22px, 2.2vw, 28px); line-height: 1.25; }
 
   /* ---------- liczby ---------- */
-  .sa .sa-haslo { font-family: var(--font); font-weight: 400; font-size: clamp(32px, 5vw, 72px); line-height: 1.08; letter-spacing: -0.015em; margin: 0 0 clamp(48px, 6vw, 80px); text-wrap: balance; }
+  .sa .sa-haslo { font-family: var(--font); font-weight: 400; font-size: clamp(32px, 4.1vw, 58px); line-height: 1.08; letter-spacing: -0.015em; margin: 0; text-wrap: balance; }
+  .sa-czym { padding-bottom: 80px; }
+  .sa-paradoks { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; margin-bottom: 72px; }
+  .sa-paradoks .sa-foto { aspect-ratio: 3 / 2; }
   .sa-liczby { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 24px; margin: 40px 0 96px; }
   .sa-liczba { border-top: 2px solid var(--ink); padding-top: 14px; }
   .sa-liczba b { display: block; font-family: var(--head); font-weight: 600; font-size: clamp(32px, 4vw, 56px); line-height: 1; margin-bottom: 8px; }
@@ -238,12 +246,20 @@
   @media (max-width: 900px) {
     .sa-filmy, .sa-trzy, .sa-glosy, .sa-formy { grid-template-columns: 1fr; }
     .sa-galeria { grid-template-columns: repeat(2, minmax(0,1fr)); }
+    .sa-galeria figure.sa-duze { grid-row: auto; }
+    .sa-galeria figure.sa-duze .sa-foto { flex: none; height: auto; aspect-ratio: 1 / 1; }
     .sa-liczby { grid-template-columns: 1fr; }
     .sa { font-size: 17px; }
     .sa-wrap { width: min(1180px, 100% - 40px); }
     .sa-sec { padding-block: 80px; }
     .sa-ev { padding-block: 56px; }
-    .sa-intro, .sa-rok__head, .sa-ev__grid, .sa-swiatlo__grid, .sa-dwa, .sa-cytat, .sa-osoby, .sa-stopka__grid { grid-template-columns: 1fr; gap: 36px; }
+    .sa-czym { padding-bottom: 56px; }
+    .sa-rok__gora { padding-top: 72px; }
+    .sa-rok__head { padding-bottom: 32px; }
+    .sa .sa-rok h2 { margin-bottom: 28px; }
+    .sa-rok__opis { grid-template-columns: 1fr; gap: 1em; }
+    .sa-paradoks { margin-bottom: 48px; }
+    .sa-paradoks, .sa-intro, .sa-ev__grid, .sa-swiatlo__grid, .sa-dwa, .sa-cytat, .sa-osoby, .sa-stopka__grid { grid-template-columns: 1fr; gap: 36px; }
     .sa-kar .sa-ev { flex-basis: 90%; }
     .sa-kar__strzalki { display: none; }
     .sa-kar__miasta { gap: 0 18px; }
@@ -295,22 +311,21 @@
 <main>
 
 <!-- ============ ZDJĘCIE ============ -->
-<img class="sa-pas" src="images/salon-pas.jpg" alt="Dwie osoby leżą na dywanie z&nbsp;zamkniętymi oczami podczas Salonu Ambientu">
+<img class="sa-pas" src="images/salon-lezenie.jpg" alt="Publiczność leży w&nbsp;półmroku z&nbsp;zamkniętymi oczami podczas Salonu Ambientu">
 
 <!-- ============ CZYM JEST SALON ============ -->
-<section class="sa-sec" aria-labelledby="sa-czym">
+<section class="sa-sec sa-czym" aria-labelledby="sa-czym">
   <div class="sa-wrap sa-intro">
     <div>
       <h2 id="sa-czym">Sztuka zatrzymania</h2>
       <p class="sa-big">W&nbsp;świecie nadmiaru i&nbsp;pośpiechu od 12 lat tworzymy przestrzeń realnego zatrzymania. Zamiast biernego odbioru koncertu uczestnicy leżą na dywanach w&nbsp;miękkim świetle i&nbsp;doświadczają dźwięku w&nbsp;pełnym skupieniu. Na scenach Salonów zagrało już ponad 130 polskich i&nbsp;międzynarodowych twórców.</p>
       <p>To sprawdzony format: sale są pełne, a&nbsp;na Salony przychodzą zarówno stali słuchacze ambientu i&nbsp;muzyki eksperymentalnej, jak i&nbsp;osoby, które po prostu chcą się wyciszyć.</p>
-      <img class="sa-foto" src="images/publicznosc-na-dywanach.jpg" alt="publiczność leżąca na dywanach podczas Salonu" loading="lazy" style="margin-top:32px">
     </div>
     <ul class="sa-zasady">
       <li><strong>Występy na żywo i&nbsp;DJ sety</strong>Grają u&nbsp;nas czołowe postacie ambientu, neoklasyki i&nbsp;eksperymentalnej elektroniki, na żywo i&nbsp;za konsoletą.</li>
       <li><strong>Strefa Ciszy</strong>Chowasz telefon, nie rozmawiasz, oddychasz głęboko. Tę zasadę wypracowaliśmy razem z&nbsp;gośćmi i&nbsp;wszyscy jej przestrzegają.</li>
       <li><strong>Własna scenografia</strong>Przywozimy dywany i&nbsp;poduchy. Zamieniamy salę w&nbsp;bezpieczną, komfortową przestrzeń do uważnego słuchania.</li>
-      <li><strong>Światło i&nbsp;aromaterapia</strong>Oświetlenie oraz subtelne olejki eteryczne dobierane specjalnie do charakteru i&nbsp;możliwości technicznych miejsca.</li>
+      <li><strong>Reżyseria światła</strong>Oświetlenie dobieramy do charakteru i&nbsp;możliwości technicznych miejsca. Na wybranych Salonach dopełniają je olejki eteryczne.</li>
       <li><strong>Autorska narracja</strong>Aktorki i&nbsp;aktorzy prowadzą wieczór tekstem napisanym z&nbsp;myślą o&nbsp;konkretnej przestrzeni i&nbsp;temacie wydarzenia.</li>
     </ul>
   </div>
@@ -319,7 +334,10 @@
 <!-- ============ LICZBY ============ -->
 <section class="sa-sec" aria-label="Salony w liczbach" style="padding-top:0">
   <div class="sa-wrap">
-    <p class="sa-haslo">Paradoks Salonów Ambientu polega na tym, że dają ludziom wyciszenie, ale o&nbsp;wydarzeniu jest naprawdę głośno.</p>
+    <div class="sa-paradoks">
+      <img class="sa-foto" src="images/publicznosc-na-dywanach.jpg" alt="publiczność leżąca na dywanach podczas Salonu" loading="lazy">
+      <p class="sa-haslo">Paradoks Salonów Ambientu polega na tym, że dają ludziom wyciszenie, ale o&nbsp;wydarzeniu jest naprawdę głośno.</p>
+    </div>
     <div class="sa-liczby" style="margin-bottom:0">
       <div class="sa-liczba"><b>100+</b>zrealizowanych Salonów Ambientu od 2014 roku</div>
       <div class="sa-liczba"><b>12 lat</b>doświadczenia w&nbsp;tworzeniu wydarzeń uważnego słuchania</div>
@@ -329,10 +347,11 @@
 </section>
 
 <!-- ============ ROK 2026 ============ -->
-<section aria-labelledby="sa-rok">
+<section class="sa-rok" aria-labelledby="sa-rok">
+  <div class="sa-rok__gora">
   <div class="sa-wrap sa-rok__head">
-    <h2 id="sa-rok" style="font-size:clamp(32px,3.8vw,56px);margin:0">2026: pięć Salonów o&nbsp;dobrostanie</h2>
-    <div>
+    <h2 id="sa-rok">2026: pięć Salonów o&nbsp;dobrostanie</h2>
+    <div class="sa-rok__opis">
       <p>W&nbsp;tym roku po raz pierwszy poświęciliśmy cały cykl jednemu tematowi: dobrostanowi. Każdy Salon podejmował inny jego aspekt, od odpoczynku w&nbsp;naturze po zdrowie psychiczne. To sprawy, o&nbsp;których mówi się za mało, a&nbsp;które dotyczą każdego z&nbsp;nas. Cykl dofinansował Minister Kultury i&nbsp;Dziedzictwa Narodowego w&nbsp;ramach programu „Muzyka”.</p>
       <p style="margin:0">Doszły też dwie nowe rzeczy. Wieczory prowadzili młodzi aktorzy i&nbsp;aktorki, a&nbsp;w każdym miejscu stawała instalacja świetlna Aliaksandra Pravalinskiego.</p>
     </div>
@@ -350,6 +369,7 @@
       <button type="button" data-krok="-1" aria-label="Poprzedni Salon" disabled>←</button>
       <button type="button" data-krok="1" aria-label="Następny Salon">→</button>
     </div>
+  </div>
   </div>
   <div class="sa-kar" tabindex="0" role="region" aria-label="Salony 2026, przewijaj w bok">
 
@@ -419,7 +439,7 @@
         <ul class="sa-sklad"><li>Perila <small>live</small></li><li>Ulla <small>live</small></li><li>Dtekk</li><li>Filip Zaręba <small>narrator</small></li></ul>
       </div>
       <div>
-        <img class="sa-foto" src="images/gdansk-targ-rakowy.jpg" alt="Gdańsk, Targ Rakowy" loading="lazy">
+        <img class="sa-foto" src="images/gdansk-publicznosc.jpg" alt="Publiczność w&nbsp;ciepłym świetle na Salonie w&nbsp;Gdańsku" loading="lazy">
         <p>Finał cyklu przygotowaliśmy z&nbsp;Instytutem Kultury Miejskiej. Wystąpiły dwie czołowe postacie berlińskiej sceny eksperymentalnej: Perila, która łączy nagrania terenowe z&nbsp;głosem i&nbsp;poezją, oraz Ulla, tworząca z&nbsp;elektroniki, preparowanego fortepianu i&nbsp;wokalnych sampli. Instalacja świetlna jeszcze nigdy nie wyglądała tak imponująco.</p>
       </div>
     </div>
@@ -456,19 +476,19 @@
         <img class="sa-foto" src="images/centralny-salon-ambientu.jpg" alt="Centralny Salon Ambientu" loading="lazy">
         <h3>Centralny Salon Ambientu</h3>
         <span class="sa-meta">Co roku podczas Up To Date Festival</span>
-        <p>Kulminacja całego roku Salonów. Odbywa się podczas festiwalu, zanim ruszą główne sceny. Przez lata jego domem była Aula Magna Pałacu Branickich. W&nbsp;2026 roku przenieśliśmy go do Galerii Arsenał Elektrownia, gdzie ambient spotkał się ze sztuką współczesną. Miejsc jest niewiele, a&nbsp;wejściówki rozchodzą się przed festiwalem.</p>
+        <p>Kulminacja całego roku Salonów, zanim ruszą główne sceny festiwalu. Przez lata jego domem była Aula Magna Pałacu Branickich, a&nbsp;w&nbsp;2026 roku Galeria Arsenał Elektrownia. Miejsc jest niewiele, a&nbsp;wejściówki rozchodzą się przed festiwalem.</p>
       </div>
       <div>
         <img class="sa-foto" src="images/stadion-ambientu.jpg" alt="Pierwszy Stadion Ambientu na Chorten Arenie" loading="lazy">
         <h3>Stadion Ambientu</h3>
         <span class="sa-meta">29.05.2025, Chorten Arena, Białystok</span>
-        <p>Pierwszym Stadionem Ambientu otworzyliśmy 16. edycję Up To Date Festival. Publiczność rozsiadła się na murawie Chorten Areny, a&nbsp;zagrali Fennesz, Barker i&nbsp;Pejzaż.</p>
+        <p>Pierwszym Stadionem Ambientu otworzyliśmy 16. edycję Up To Date Festival. Na murawie Chorten Areny, gdzie na co dzień grają piłkarze, rozsiadła się publiczność, by w&nbsp;skupieniu słuchać muzyki. Zagrali Fennesz, Barker i&nbsp;Pejzaż.</p>
       </div>
       <div>
         <img class="sa-foto" src="images/ambient-park.jpg" alt="Ambient Park, ludzie na kocach w&nbsp;parku" loading="lazy">
         <h3>Ambient Park</h3>
         <span class="sa-meta">Aleja Ambientowa, Białystok</span>
-        <p>Salon pod gołym niebem, w&nbsp;Parku Konstytucji 3 Maja, na Alei Ambientowej. Aleja powstała z&nbsp;naszej inicjatywy, a&nbsp;Miasto oficjalnie nadało jej tę nazwę. Pierwszy Ambient Park zrobiliśmy w&nbsp;2010 roku. Wstęp jest wolny, muzyka gra cały dzień, są zajęcia dla dzieci, joga, a&nbsp;wieczorem film pod gwiazdami.</p>
+        <p>Salon pod gołym niebem, po raz pierwszy w&nbsp;2010 roku. Z&nbsp;naszej inicjatywy powstała tu Aleja Ambientowa, a&nbsp;Miasto oficjalnie nadało jej nazwę. Muzyka gra cały dzień, są joga, zajęcia dla dzieci i&nbsp;wieczorny film. Wstęp wolny.</p>
       </div>
     </div>
   </div>
@@ -480,20 +500,20 @@
     <h2 id="sa-realizacje">Salony w&nbsp;obrazach</h2>
     <p class="sa-narrow">Wybrane realizacje, także te przygotowane wspólnie z&nbsp;markami.</p>
     <div class="sa-galeria">
-      <figure class="sa-duze"><img class="sa-foto" src="images/palac-branickich-aula-magna.jpg" alt="Centralny Salon Ambientu w&nbsp;Auli Magna Pałacu Branickich" loading="lazy"><figcaption><b>Pałac Branickich</b>Centralny Salon Ambientu w&nbsp;Auli Magna. Barokowe wnętrze, projekcje na ścianach i&nbsp;pełna sala na dywanach.</figcaption></figure>
-      <figure><img class="sa-foto" src="images/rrose-gong.jpg" alt="Rrose gra na gongu w&nbsp;czerwonym świetle" loading="lazy"><figcaption><b>Rrose i&nbsp;gong</b>Rrose, jedna z&nbsp;ikon eksperymentalnej elektroniki, w&nbsp;duecie z&nbsp;gongiem.</figcaption></figure>
+      <figure class="sa-duze"><img class="sa-foto" src="images/palac-branickich-aula-magna.jpg" alt="Centralny Salon Ambientu w&nbsp;Auli Magna Pałacu Branickich" loading="lazy"><figcaption><b>Pałac Branickich</b>Centralny Salon Ambientu w&nbsp;Auli Magna: barokowe wnętrze, projekcje na ścianach i&nbsp;publiczność na dywanach.</figcaption></figure>
+      <figure><img class="sa-foto" src="images/rrose-gong.jpg" alt="Rrose gra na gongu w&nbsp;czerwonym świetle" loading="lazy"><figcaption><b>Rrose i&nbsp;gong</b>Rrose, ikona eksperymentalnej elektroniki, w&nbsp;duecie z&nbsp;gongiem.</figcaption></figure>
       <figure><img class="sa-foto" src="images/dywany-agnella.jpg" alt="Dywan Agnella z&nbsp;napisem Strefa Ciszy" loading="lazy"><figcaption><b>Dywany Agnella</b>Białostocka Agnella zaprojektowała dla nas dywany z&nbsp;napisem „Strefa Ciszy”. To na nich publiczność spędza cały wieczór.</figcaption></figure>
-      <figure><img class="sa-foto" src="images/harmony-oils.jpg" alt="Olejki Harmony Oils: sosna i&nbsp;eukaliptus" loading="lazy"><figcaption><b>Olejki Harmony Oils</b>Sosna i&nbsp;eukaliptus od Harmony Oils. Na Salonie zapach jest tak samo ważny jak muzyka.</figcaption></figure>
+      <figure><img class="sa-foto" src="images/harmony-oils.jpg" alt="Olejki Harmony Oils: sosna i&nbsp;eukaliptus" loading="lazy"><figcaption><b>Olejki Harmony Oils</b>Na wybranych Salonach muzyce towarzyszy zapach. Kompozycję sosny i&nbsp;eukaliptusa stworzyliśmy z&nbsp;olejków Harmony Oils.</figcaption></figure>
       <figure><img class="sa-foto" src="images/instalacja-anastazji.jpg" alt="Instalacja Kiś ogórki, nie emocje: stół z&nbsp;ogórkami, koprem i&nbsp;słojami" loading="lazy"><figcaption><b>Kiś ogórki, nie emocje</b>Instalacja Anastazji Charnaus: słoje, ogórki i&nbsp;koper jako opowieść o&nbsp;tłumieniu emocji. O&nbsp;zdrowiu psychicznym mówimy tu z&nbsp;humorem, ale poważnie. Podobną instalację możemy stworzyć wspólnie z&nbsp;marką.</figcaption></figure>
-      <figure class="sa-kafel"><a class="sa-kafel__in" href="#kontakt"><b>Tu może stanąć Twoja instalacja</b><span>Masz produkt, który pasuje do wieczoru z&nbsp;ambientem? Wymyślmy razem, jak go pokazać.</span><em>Napisz do nas →</em></a></figure>
-      <figure><img class="sa-foto" src="images/salon-w-teatrze.jpg" alt="Julian Świeżewski z&nbsp;mikrofonem między leżącymi gośćmi" loading="lazy"><figcaption><b>Narracja na żywo</b>Julian Świeżewski mówi tekst napisany na ten wieczór, stojąc między leżącymi gośćmi.</figcaption></figure>
-      <figure><img class="sa-foto" src="images/sztuka-i-muzyka.jpg" alt="Salon Ambientu w&nbsp;Galerii Arsenał Elektrownia" loading="lazy"><figcaption><b>Salon w&nbsp;galerii</b>Galeria Arsenał Elektrownia. Wystawa, projekcje i&nbsp;muzyka w&nbsp;jednej przestrzeni.</figcaption></figure>
-      <figure><img class="sa-foto" src="images/zabytkowe-wnetrze.jpg" alt="Koncert na fortepianie pod żyrandolem w&nbsp;Pałacu Branickich" loading="lazy"><figcaption><b>Neoklasyka</b>Fortepian pod kryształowym żyrandolem Pałacu Branickich. Na Salonach gra nie tylko elektronika.</figcaption></figure>
+      <figure class="sa-kafel"><a class="sa-kafel__in" href="#kontakt"><b>Tu może stanąć Twoja instalacja</b><span>Zaprojektujmy wspólnie obecność Twojej marki na Salonie.</span><em>Napisz do nas →</em></a></figure>
+      <figure><img class="sa-foto" src="images/salon-w-teatrze.jpg" alt="Julian Świeżewski z&nbsp;mikrofonem między leżącymi gośćmi" loading="lazy"><figcaption><b>Narracja na żywo</b>Julian Świeżewski czyta tekst napisany specjalnie na ten wieczór, wśród leżącej publiczności.</figcaption></figure>
+      <figure><img class="sa-foto" src="images/sztuka-i-muzyka.jpg" alt="Salon Ambientu w&nbsp;Galerii Arsenał Elektrownia" loading="lazy"><figcaption><b>Salon w&nbsp;galerii</b>Galeria Arsenał Elektrownia: wystawa, projekcje i&nbsp;muzyka w&nbsp;jednej przestrzeni.</figcaption></figure>
+      <figure><img class="sa-foto" src="images/zabytkowe-wnetrze.jpg" alt="Koncert na fortepianie pod żyrandolem w&nbsp;Pałacu Branickich" loading="lazy"><figcaption><b>Neoklasyka</b>Fortepian pod kryształowym żyrandolem Pałacu Branickich. Na Salonach wybrzmiewa nie tylko elektronika.</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- ============ GŁOSY ============ -->
+<!-- ============ GŁOSY (ukryte do czasu zebrania cytatów: usuń tę linię i linię „koniec ukrycia”) ============
 <section class="sa-sec" aria-labelledby="sa-glosy" style="padding-top:0">
   <div class="sa-wrap">
     <h2 id="sa-glosy">Co mówią o&nbsp;nas instytucje</h2>
@@ -505,6 +525,7 @@
     </div>
   </div>
 </section>
+koniec ukrycia -->
 
 <!-- ============ PARTNERZY ============ -->
 <section class="sa-sec sa-partnerzy" aria-labelledby="sa-partnerzy" style="padding-top:0">
@@ -608,6 +629,7 @@
     <div class="sa-formy">
       <div><b>Współorganizacja</b>Tworzymy Salon wspólnie. Instytucja zapewnia przestrzeń i&nbsp;współfinansuje wydarzenie, my odpowiadamy za program, artystów, scenografię i&nbsp;światło. Podział budżetu ustalamy indywidualnie, zależnie od wkładu każdej ze stron.</div>
       <div><b>Salon na zamówienie</b>Przygotowujemy całe wydarzenie, od koncepcji i&nbsp;programu po realizację. Punktem wyjścia są Twoje założenia, charakter miejsca i&nbsp;publiczność, do której chcesz dotrzeć.</div>
+      <div class="sa-formy__cala"><b>Wszystko ustalamy wspólnie</b>Każdy Salon dopasowujemy do miejsca: liczbę gości, przebieg wieczoru, głośność, światło i&nbsp;zapach, montaż, podział kosztów i&nbsp;wpływy z&nbsp;biletów. Zacznijmy od rozmowy o&nbsp;Twojej przestrzeni.</div>
     </div>
 
     <div class="sa-dwa">
@@ -616,7 +638,7 @@
         <p>Zapraszamy do współpracy teatry, filharmonie, domy kultury, galerie i&nbsp;muzea. Każdy Salon przygotowujemy z&nbsp;myślą o&nbsp;konkretnym miejscu, jego charakterze i&nbsp;publiczności.</p>
         <ul>
           <li>Program muzyczny i&nbsp;narrator dobrani do miejsca</li>
-          <li>Scenografia: dywany, poduchy, zapachy i&nbsp;instalacja świetlna</li>
+          <li>Scenografia: dywany, poduchy i&nbsp;instalacja świetlna</li>
           <li>Możliwość połączenia Salonu z&nbsp;wystawą lub projekcją filmu</li>
           <li>Wydarzenia na szczególne okazje, takie jak rocznicowy Salon, który co roku tworzymy z&nbsp;Muzeum Pamięci Sybiru</li>
           <li>Promocja w&nbsp;naszych kanałach</li>
